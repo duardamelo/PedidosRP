@@ -1,0 +1,137 @@
+.admin-cardapio-body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f9;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* Reaproveita o cabeçalho escuro padrão */
+.rp-admin-header {
+  background-color: #1e293b;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.rp-admin-header .logo {
+  font-weight: bold;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+.rp-admin-header nav a {
+  color: #cbd5e1;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.rp-admin-header nav a:hover {
+  color: white;
+}
+
+/* Container do Formulário e da Tabela */
+.container-admin-cardapio {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.container-admin-cardapio h1 {
+  font-size: 24px;
+  color: #0f172a;
+  margin-bottom: 5px;
+}
+
+.container-admin-cardapio p {
+  color: #64748b;
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+/* Formulário de Configuração */
+.form-configurar-dia {
+  background-color: #f8fafc;
+  padding: 20px;
+  border-radius: 6px;
+  border: 1px solid #e2e8f0;
+  margin-bottom: 35px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #334155;
+  font-size: 14px;
+}
+
+.form-group input, 
+.form-group select, 
+.form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  font-size: 14px;
+  color: #1e293b;
+  box-sizing: border-box;
+}
+
+.form-group input:focus, 
+.form-group select:focus, 
+.form-group textarea:focus {
+  outline: none;
+  border-color: #1e293b;
+}
+
+.btn-salvar-cronograma {
+  background-color: #1e293b;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-salvar-cronograma:hover {
+  background-color: #0f172a;
+}
+
+/* Tabelas Administrativas */
+.tabela-cronograma {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  margin-top: 15px;
+}
+
+.tabela-cronograma th {
+  background-color: #f1f5f9;
+  color: #475569;
+  padding: 12px;
+  font-weight: 600;
+  font-size: 14px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.tabela-cronograma td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 14px;
+  color: #334155;
+}

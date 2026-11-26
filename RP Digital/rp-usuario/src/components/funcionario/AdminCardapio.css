@@ -1,0 +1,122 @@
+/* Escopo Geral do Painel do Funcionário */
+.admin-cardapio-body, 
+.admin-pedidos-body, 
+.admin-estoque-body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f9;
+  min-height: 100vh;
+  padding: 10px 0;
+}
+
+/* Containers Brancos Padronizados */
+.container-admin-cardapio, 
+.container-admin-pedidos, 
+.container-admin-estoque {
+  max-width: 1100px;
+  margin: 20px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+/* Formulário de Configuração do Cardápio */
+.form-configurar-dia {
+  background-color: #f8fafc;
+  padding: 20px;
+  border-radius: 6px;
+  border: 1px solid #e2e8f0;
+  margin-bottom: 30px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.form-group input, 
+.form-group select, 
+.form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+/* Botões no Padrão Verde Institucional */
+.btn-salvar-cronograma, 
+.btn-entregar {
+  background-color: #2e7d32;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-salvar-cronograma:hover, 
+.btn-entregar:hover {
+  background-color: #1b5e20;
+}
+
+/* Botão Sair da Conta (Alerta em Vermelho) */
+.btn-logout-adm {
+  background-color: transparent;
+  color: #d32f2f;
+  border: 1px solid #d32f2f;
+  padding: 6px 14px;
+  border-radius: 4px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-logout-adm:hover {
+  background-color: #d32f2f;
+  color: white;
+}
+
+/* Todas as Tabelas da Cozinha (Cardápio, Pedidos e Estoque) */
+.tabela-cronograma, 
+.tabela-admin-pedidos, 
+.tabela-estoque {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.tabela-cronograma th, 
+.tabela-admin-pedidos th, 
+.tabela-estoque th {
+  background-color: #e8f5e9; /* Fundo verde sutil */
+  color: #1b5e20;
+  padding: 12px;
+  font-weight: bold;
+  border-bottom: 2px solid #a5d6a7;
+  text-align: left;
+}
+
+.tabela-cronograma td, 
+.tabela-admin-pedidos td, 
+.tabela-estoque td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #e2e8f0;
+  color: #334155;
+  font-size: 14px;
+}
+
+/* Alertas de Estoque */
+.estoque-zerado {
+  color: #d32f2f;
+  font-weight: bold;
+  background-color: #fef2f2;
+}
